@@ -6,7 +6,7 @@
 1. Лазарев Александр Александрович, [GitHub](https://github.com/Arsey), [LinkedIn](https://www.linkedin.com/in/arsey) 
 1. Куцев Роман Анатольевич, [GitHub](https://github.com/Kucev), [e-mail](mailto:roman@kucev.ru)
 1. Буянкин Михаил Александрович
-1. Яшин Владимир Дмитриевич [e-mail](mailto:vdyashin@gmail.com), [GitHub](https://github.com/vdyashin)
+1. Яшин Владимир Дмитриевич [e-mail](mailto:vdyashin@gmail.com), [GitHub](https://github.com/vdyashin), [LinkedIn](https://www.linkedin.com/in/vladimir-yashin/)
 1. Жеглов Дмитрий Андреевич
 1. Лабинцев Егор Сергеевич, [LinkedIn](https://www.linkedin.com/in/egorlabintcev/) 
 1. Онищенко Елена Вячеславовна
