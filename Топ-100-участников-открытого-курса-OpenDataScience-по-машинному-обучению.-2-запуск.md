@@ -14,7 +14,7 @@
 1. Немчинов Егор Игоревич, [GitHub](https://github.com/ImmortalTurtle), [LinkedIn](https://www.linkedin.com/in/egor-nemchinov-4a57a2150/), [e-mail](mailto://nemchegor@gmail.com)
 1. Власов Кирилл Вячеславович, [e-mail](mailto://vlasoff.k@gmail.com)
 1. Данилов Денис Валерьевич, [e-mail](mailto://danilov.d8@gmail.com), [LinkedIn](https://www.linkedin.com/in/den-danilov-88326b7b/)
-1. Tetyana Gavrylenko. [e-mail](mailto://tegavrylenko@gmail.com), [LinkedIn](https://www.linkedin.com/in/tetyana-gavrylenko/), [github](https://github.com/taguka)
+1. Tetyana Gavrylenko, [e-mail](mailto://tegavrylenko@gmail.com), [LinkedIn](https://www.linkedin.com/in/tetyana-gavrylenko/), [github](https://github.com/taguka)
 1. Кузнецов Илья Ефимович, [LinkedIn](https://www.linkedin.com/in/efimich/), [e-mail](mailto://kuilef42@gmail.com)
 1. Челяпин Павел Сергеевич, [Kaggle](https://www.kaggle.com/ungvert/), [GitHub](https://github.com/ungvert/)
 1. Малюгина Анастасия Алексеевна
