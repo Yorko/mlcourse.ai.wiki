@@ -1,14 +1,14 @@
 :arrow_down: *Scroll down for the Russian version* :arrow_down:
 
 # Software requirements
-Generally, installing the latest [Anaconda 3](https://www.anaconda.com/download/) distribution will suffice (it contains `NumPy`, `Pandas`, `Sklearn` and lots of over libraries). However, some other packages are also used – `Xgboost` and `Vowpal Wabbit` to name a couple. Installing these on Windows might be painful
+Generally, installing the latest [Anaconda 3](https://www.anaconda.com/download/) distribution will suffice (it contains `NumPy`, `Pandas`, `Sklearn` and lots of over libraries). However, some other packages are also used – `Xgboost` and `Vowpal Wabbit` to name a couple. Installing these on Windows might be painful.
 
 # Docker
-All necessaty software is already installed and distributed in a form of a [Docker container](https://hub.docker.com/r/festline/mlcourse_open/)
+All necessaty software is already installed and distributed in a form of a [Docker container](https://hub.docker.com/r/festline/mlcourse_open/). Instruction:
 
  - install [Docker](https://docs.docker.com/engine/installation/)
  - in case of Windows you might need to [turn on virtualization](http://www.sysprobs.com/disable-enable-virtualization-technology-bios) in BIOS
- - clone and download this repository
+ - clone and download the [mlcourse_open](https://github.com/Yorko/mlcourse_open) repository
  - cd in terminal into `mlcourse_open`
  - execute `python run_docker_jupyter.py`. First time it might take 5-10 minutes
  - optionally, you can add some more installations to the [Dockerfile](https://github.com/Yorko/mlcourse_open/blob/master/Dockerfile) file, build locally the Docker image (`docker build -t <tag_name> .`) and run `python run_docker_jupyter.py -t <tag_name>`
