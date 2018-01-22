@@ -1,10 +1,10 @@
 # Тьюториалы
 ## 1 сессия
 - Михаил Комаров. [Экспериментируем с Azure ML: Классификация, деревья решений](https://habrahabr.ru/company/microsoft/blog/328826/)
-- Дмитрий Жеглов. [Word2Vec](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_notebooks/tutorials/word2vec_demonzheg.ipynb)
+- Дмитрий Жеглов. [Word2Vec](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/tutorials/word2vec_demonzheg.ipynb)
 - Владимир Яшин. [Метод прыжков для выбора числа кластеров](https://goo.gl/92XmP8)
 - Екатерина Шаймарданова. [Автоматизированное машинное обучение и библиотека TeaPOT](https://goo.gl/iJa1gF)
-- Георгий Емельянов. [Convolution Neural Networks. Traffic Signs Recognition](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_notebooks/tutorials/traffic_signs_cnn_georguy.ipynb)
+- Георгий Емельянов. [Convolution Neural Networks. Traffic Signs Recognition](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/tutorials/traffic_signs_cnn_georguy.ipynb)
 - Александр Лазарев. [Novelty detection при классификации изображений](https://goo.gl/kWxwwh)
 - Егор Лабинцев. [Работа с несбалансированными выборками](https://goo.gl/8QUqB6)
 - Вера Александровская. [Рисуем интерактивные карты с Folium](https://goo.gl/XU34YJ)
@@ -12,14 +12,14 @@
 
 ## 2 сессия
 - Андрей Гуревич (@amber4eg). "Как получать оповещения от Jupyter notebook`а в Telegram?" [ipynb](https://goo.gl/nRdHm3), [slack](https://opendatascience.slack.com/archives/C39147V60/p1507884977000016)
-- Егор Урванов (@hedgehogues). "Алгоритм кластеризации CLOPE". [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_notebooks/tutorials/CLOPE_hedgehogues_urvanov.ipynb?flush_cache=true), [slack](https://opendatascience.slack.com/archives/C39147V60/p1508764530000601)
-- Михаил Казачок (@miklgr500). "Другая сторона tensorflow:KMeans". [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_notebooks/tutorials/tf_kmeans_miklgr500.ipynb), [slack](https://opendatascience.slack.com/archives/C39147V60/p1509118232000320)
+- Егор Урванов (@hedgehogues). "Алгоритм кластеризации CLOPE". [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/tutorials/CLOPE_hedgehogues_urvanov.ipynb?flush_cache=true), [slack](https://opendatascience.slack.com/archives/C39147V60/p1508764530000601)
+- Михаил Казачок (@miklgr500). "Другая сторона tensorflow:KMeans". [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/tutorials/tf_kmeans_miklgr500.ipynb), [slack](https://opendatascience.slack.com/archives/C39147V60/p1509118232000320)
 - Андрей Лукьяненко (@artgor). "Использование ipywidgets в jupyter notebook". [ipynb](https://goo.gl/mBhLBb), [slack](https://opendatascience.slack.com/archives/C39147V60/p1509348619000083)
-- Алексей Григорьев (@ololo). "Многорукие бандиты и реклама RTB". [ipynb](http://nbviewer.jupyter.org/github/alexeygrigorev/mlcourse_open/blob/master/jupyter_notebooks/tutorials/multi-armed_bandits/mab.ipynb), [slack](https://opendatascience.slack.com/archives/C39147V60/p1509382685000653)
+- Алексей Григорьев (@ololo). "Многорукие бандиты и реклама RTB". [ipynb](http://nbviewer.jupyter.org/github/alexeygrigorev/mlcourse_open/blob/master/jupyter_russian/tutorials/multi-armed_bandits/mab.ipynb), [slack](https://opendatascience.slack.com/archives/C39147V60/p1509382685000653)
 - Артем Трунов (@datamove). "Pipeline и Feature Union - практика применения". [ipynb]( https://goo.gl/zZW6tq), [slack](https://opendatascience.slack.com/archives/C39147V60/p1509804898000080)
 - Игорь Котенков (@stalkermustang). "Hyperopt для начинающих". [ipynb](https://goo.gl/n4GBKW), [slack](https://opendatascience.slack.com/archives/C39147V60/p1510011677000213)
 - Вадим Сафронов (@vadym.safronov). "Незадача коммивояжера и красный октябрь". [habr](https://habrahabr.ru/company/ods/blog/339338/), [slack](https://opendatascience.slack.com/archives/C39147V60/p1510072192000694)
-- Валентина Бирюкова (@myltykritik). "Сделай это красиво!". [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_notebooks/tutorials/make_it_beautiful_myltykritik.ipynb), [slack](https://opendatascience.slack.com/archives/C39147V60/p1510085184000477)
+- Валентина Бирюкова (@myltykritik). "Сделай это красиво!". [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/tutorials/make_it_beautiful_myltykritik.ipynb), [slack](https://opendatascience.slack.com/archives/C39147V60/p1510085184000477)
 - Елена Девятайкина (@elenadevyataykina). "Оценка плотности с Gaussian Mixture Models". [ipynb](https://goo.gl/BSNeyU), [slack](https://opendatascience.slack.com/archives/C39147V60/p1510160387000259)
 - Илья Тетерников (@tetelias). "Mlxtend". [ipynb](https://goo.gl/S9eBis), [slack](https://opendatascience.slack.com/archives/C39147V60/p1510176104000438)
 - Айрат Мустаев (@airat). "Обработка данных с АЦП ZetLab". [ipynb](https://goo.gl/zDcm5X), [slack](https://opendatascience.slack.com/archives/C39147V60/p1510184216000291)
@@ -29,12 +29,12 @@
 Правила и критерии оценки описаны [тут](https://goo.gl/7oVhjs).
 ## 2 сессия
 1. Андрей Куценко (@anti111). "Прогноз успеваемости школьников", [ipynb](https://goo.gl/JTgz6J)
-2. Дмитрий Кустиков (@waniz). "Исследование данных [соревнования](https://www.kaggle.com/ludobenistant/hr-analytics/) Human Resources Analytics", [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_notebooks/projects_individual/project_human_resources_analytics_waniz.ipynb)
+2. Дмитрий Кустиков (@waniz). "Исследование данных [соревнования](https://www.kaggle.com/ludobenistant/hr-analytics/) Human Resources Analytics", [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/projects_individual/project_human_resources_analytics_waniz.ipynb)
 3. Кирилл Власов (@vlasoff). "Прогноз посещаемости музеев РФ", [ipynb](https://goo.gl/3qdvfE)
 4. Андрей Лукьяненко (@artgor). "Маркетинговые кампании португальских банков и их успешность", [ipynb](https://goo.gl/T9eDRb)
 5. Евгений Машкин (@emashkin). "Идентификация пользователя по его индивидуальным особенностям набора текста на клавиатуре", [ipynb](https://goo.gl/RJPsa9)
 6. Дина Ефремова (@ldinka). "Тематическое моделирование с помощью BigARTM", [ipynb](https://goo.gl/uGF8cb)
-7. Айрат Мустаев (@airat). "Классификация групповых и одиночных целей", [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_notebooks/projects_individual/project_seismic_waves_airat.ipynb)
+7. Айрат Мустаев (@airat). "Классификация групповых и одиночных целей", [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/projects_individual/project_seismic_waves_airat.ipynb)
 8. Александр Уваров (@uvarov). "Прогнозирование размера следующего платежа пользователя в приложении", [ipynb](https://goo.gl/JTgVLx)
 9. Петр Катренко (@petrucho). "Изменение меток классов в задаче многоклассовой классификации с использованием данных википедии и алгоритма word2vec", [ipynb](https://goo.gl/kBRhzE)
 10. Денис Мороз (@denismoroz). "Отгадай писателя ужастиков", [ipynb](https://goo.gl/w3ucXK)
