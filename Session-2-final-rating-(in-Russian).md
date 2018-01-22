@@ -1,4 +1,5 @@
 ![](https://github.com/Yorko/mlcourse_open/blob/master/img/ods_stickers.jpg)
+# Топ 100 участников открытого курса OpenDataScience по машинному обучению. 2 запуск
 (по финальному рейтингу, в порядке убывания баллов. Всего было 1305 участников, курс прошел в сентябре-ноябре 2017 года)
 1. Бирюкова Валентина, [GitHub](https://github.com/MyLtYkRiTiK), [LinkedIn](https://www.linkedin.com/in/myltykritik/), [e-mail](mailto://myltykritik777@gmail.com)
 1. Куценко Андрей Кириллович, [e-mail](mailto://andrey.kc.data.science@yandex.ru)
