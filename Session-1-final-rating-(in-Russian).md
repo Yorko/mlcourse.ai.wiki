@@ -1,5 +1,6 @@
 ![](https://github.com/Yorko/mlcourse_open/blob/master/img/ods_stickers.jpg)
-(по финальному рейтингу, в порядке убывания баллов. Всего было 530 участников)
+# Топ 100 участников открытого курса OpenDataScience по машинному обучению. 1 запуск
+(по финальному рейтингу, в порядке убывания баллов. Всего было 530 участников, курс прошел в феврале-мае 2017 года)
 
 1. Волков Дмитрий Сергеевич, [e-mail](mailto:dsvolkov@gmail.com)
 1. Лазарев Александр Александрович, [GitHub](https://github.com/Arsey), [LinkedIn](https://www.linkedin.com/in/arsey) 
