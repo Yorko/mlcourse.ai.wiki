@@ -28,7 +28,7 @@
 
 **План**
 
-- 23.04.18 – 29.04.18. [Лекция 1](https://www.youtube.com/watch?v=vT1JzLTH4G4&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv) и [Лекция 2](https://www.youtube.com/watch?v=OoUX-nOEjG0&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=2), открытие [ДЗ 1](http://cs231n.github.io/assignments2017/assignment1/)
+- 23.04.18 – 29.04.18. [Лекция 1](https://www.youtube.com/watch?v=vT1JzLTH4G4&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv) и [Лекция 2](https://www.youtube.com/watch?v=OoUX-nOEjG0&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=2), открытие ДЗ 1
 - 30.04.18 – 07.05.18. [Лекция 3](https://www.youtube.com/watch?v=h7iBpEHGVNc&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=3) и [Лекция 4](https://www.youtube.com/watch?v=h7iBpEHGVNc&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=3)
 - 08.05.18 – 13.05.18. Лекция 5 и Лекция 6, открытие ДЗ 2
 - 14.05.18 – 20.05.18. Лекция 7 и Лекция 8
