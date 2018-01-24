@@ -34,9 +34,9 @@
 1. Ляхов Игорь Геннадиевич
 1. Анненкова Ольга, [GitHub](https://github.com/olga3n)
 1. Акиньшин Евгений
-1. Evgeny Sushko  [GitHub](https://github.com/evgenysushko), [LinkedIn](https://www.linkedin.com/in/evgenysushko)
+1. Evgeny Sushko, [GitHub](https://github.com/evgenysushko), [LinkedIn](https://www.linkedin.com/in/evgenysushko)
 1. Евсеев Вадим Сергеевич
-1. Galina Malovichko
+1. Маловичко Галина, [LinkedIn](https://www.linkedin.com/in/malovichko/)
 1. Песков Роман, [LinkedIn](https://www.linkedin.com/in/romanpeskov/), [e-mail](mailto://peskovrn@gmail.com)
 1. Черкес Никита Викторович, [e-mail](mailto://paralid@gmail.com)
 1. Шерешевский Дмитрий Изяславович, [e-mail](mailto://d.shereshevskiy@gmail.com) 
