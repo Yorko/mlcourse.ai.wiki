@@ -28,7 +28,7 @@
 # Индивидуальные проекты 
 Правила и критерии оценки описаны [тут](https://goo.gl/7oVhjs).
 ## 2 сессия
-1. Андрей Куценко (@anti111). "Прогноз успеваемости школьников", [ipynb](https://goo.gl/JTgz6J)
+1. Андрей Куценко (@anti111). "Прогноз успеваемости школьников", [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_notebooks/projects_individual/project_school_grades_prediction_anti111.ipynb)
 2. Дмитрий Кустиков (@waniz). "Исследование данных [соревнования](https://www.kaggle.com/ludobenistant/hr-analytics/) Human Resources Analytics", [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/projects_individual/project_human_resources_analytics_waniz.ipynb)
 3. Кирилл Власов (@vlasoff). "Прогноз посещаемости музеев РФ", [ipynb](https://goo.gl/3qdvfE)
 4. Андрей Лукьяненко (@artgor). "Маркетинговые кампании португальских банков и их успешность", [ipynb](https://goo.gl/T9eDRb)
@@ -38,11 +38,11 @@
 8. Александр Уваров (@uvarov). "Прогнозирование размера следующего платежа пользователя в приложении", [ipynb](https://goo.gl/JTgVLx)
 9. Петр Катренко (@petrucho). "Изменение меток классов в задаче многоклассовой классификации с использованием данных википедии и алгоритма word2vec", [ipynb](https://goo.gl/kBRhzE)
 10. Денис Мороз (@denismoroz). "Отгадай писателя ужастиков", [ipynb](https://goo.gl/w3ucXK)
-11. Степан Кудин (@kalimdor). "Предсказание наличия у пациента хронической почечной недостаточности", [ipynb](https://goo.gl/QjiAzA)
-12. Андрей Гуревич (@amber4eg). "Автоматический классификатор обращений в техподдержку", [ipynb](https://goo.gl/RXvc2F)
-13. Станислав Князятов (@StanislavLeet). "Прогнозирование банкротства польских индустриальных компаний", [ipynb](https://goo.gl/ZMvUPx)
-14. Иван Липко (@ivanlipko). "Прогноз рейтинга фильма в системе TMDB", [ipynb](https://goo.gl/JRrMPf)
-15. Анастасия Малюгина (@malugina). "Анализ новостей для предсказания фондового рынка", [ipynb](https://goo.gl/YXbzM5)
+11. Степан Кудин (@kalimdor). "Предсказание наличия у пациента хронической почечной недостаточности", [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/projects_individual/project_ckd_diagnostics_kudin.ipynb)
+12. Андрей Гуревич (@amber4eg). "Автоматический классификатор обращений в техподдержку", [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_notebooks/projects_individual/project_automatic_incident_classifier.ipynb)
+13. Станислав Князятов (@StanislavLeet). "Прогнозирование банкротства польских индустриальных компаний", [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_notebooks/projects_individual/project_polish_bankruptcy_stanislavleet.ipynb?flush_cahce=true)
+14. Иван Липко (@ivanlipko). "Прогноз рейтинга фильма в системе TMDB", [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_notebooks/projects_individual/project_tmdb_ivanlipko.ipynb?flush_cahce=true)
+15. Анастасия Малюгина (@malugina). "Анализ новостей для предсказания фондового рынка", [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_notebooks/projects_individual/project_Dow_Jones_daily_news_malugina.ipynb?flush_cahce=true)
 16. Булат Бадамшин (@Bulat Badamshin). "Прогнозирование продолжительности поездки нью-йоркского такси", [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/projects_individual/project_NYC_taxi_BadamshinBI.ipynb?flush_cahce=true)
 17. Мария Тараканова (@Masha Noiseless). "Предсказание неуплаты по кредиту клиентом Тайваньского банка", [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/projects_individual/project_default_payment_masha_noiseless.ipynb?flush_cahce=true)
 18. Андрей Сухарев (@fremis). "Классификация звуковых сигналов при помощи свёрточной нейронной сети", [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/projects_individual/project_env_sound_classification_cnn_fremis.ipynb?flush_cahce=true)
