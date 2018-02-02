@@ -51,10 +51,10 @@
 8. Предсказание числа просмотров вики-страницы, [ipynb](https://github.com/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw09_time_series.ipynb)
 
 ## Wiki-страницы этого репозитория:
- - [Prerequisites: Python, математика, DevOps](https://github.com/Yorko/mlcourse_open/wiki/Prerequisites:-Python,-math-and-DevOps). О том, как лучше подготовиться к прохождению курса, если навыков программирования или знаний математики не хватает.
+ - [Prerequisites: Python, математика, DevOps](https://github.com/Yorko/mlcourse_open/wiki/Prerequisites:-Python,-math-and-DevOps-(in-Russian)). О том, как лучше подготовиться к прохождению курса, если навыков программирования или знаний математики не хватает.
  - [План совместного прохождения курса cs231n c 23.04.2018](https://github.com/Yorko/mlcourse_open/wiki/Passing-cs231n-together-(in-Russian))
  - [Авторы статей и лекторы](https://github.com/Yorko/mlcourse_open/wiki/Authors-(in-Russian)). Вкратце представляем всех, кто поработал над курсом.
- - [ПО для прохождения курса и Docker](https://github.com/Yorko/mlcourse_open/wiki/Software-requirements-and-Docker-container) – как настроить все ПО для прохождения курса. В частности, описывается, как запустить у себя Docker-контейнер, в котором уже все установлено.
+ - [ПО для прохождения курса и Docker](https://github.com/Yorko/mlcourse_open/wiki/Software-requirements-and-Docker-container-(in-Russian)) – как настроить все ПО для прохождения курса. В частности, описывается, как запустить у себя Docker-контейнер, в котором уже все установлено.
  - [Топ-100 1-ой сессии курса](https://github.com/Yorko/mlcourse_open/wiki/Session-1-final-rating-(in-Russian)). 1-я сессия курса прошла с 28 февраля по 10 июня 2017 года – с домашними заданими, соревнованиями, тьюториалами, конкурсами по визуализации и общим рейтингом. Более 500 участников.
  - [Топ-100 2-ой сессии курса](https://github.com/Yorko/mlcourse_open/wiki/Session-2-final-rating-(in-Russian)).  2-я сессия курса прошла с 6 сентября по 17 ноября 2017 года – добавились индивидуальные проекты. Более 1300 участников.
  - [Тьюториалы и проекты](https://github.com/Yorko/mlcourse_open/wiki/Individual-projects-and-tutorials-(in-Russian)). Одним из заданий в курсе было написать тьюториал на одну из тем вокруг машинного обучения и анализа данных и выполнить индивидуальный проект по предложенному плану.
