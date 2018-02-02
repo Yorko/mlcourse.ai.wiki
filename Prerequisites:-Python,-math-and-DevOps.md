@@ -1,13 +1,4 @@
-:arrow_down: *Scroll down for the Russian version* :arrow_down:
-
 Among prerequisites are knowledge of basic concepts from calculus, linear algebra, probability theory and statistics and Python programming skills. If you need to catch up, a good resource will be [Part I](http://www.deeplearningbook.org/contents/part_basics.html) of the "Deep Learning" book and various math and Python online courses (for Python actually CodeAcademy will do).
 
 Skills in GitHub, bash and Docker are highly recommended. For git & GitHub [this](https://try.github.io/levels/1/challenges/1) tutorial will suffice. Managing Docker containers will help to avoid problems with installing lots of libraries as described on [this](https://github.com/Yorko/mlcourse_open/wiki/Software-requirements-and-Docker-container) Wiki page in the repository.
 
-# More info in Russian 
-
-Для полноценного понимания материала, описанного в курсе, необходимо иметь начальные навыки программирования на Python и знание математики (математический анализ, линейная алгебра, теория вероятностей, математическая статистика) на уровне 2 курса технического ВУЗа.
-
-- основы высшей математики можно повторить по [этим](https://yadi.sk/d/yEXkABC_353Zmh) конспектам YDF & MIPT (делюсь с разрешения куратора специализации). Кратко, на русском – то что надо. Если подробно, то матан – Кудрявцев, линал – Кострикин, оптимизация – [Boyd](https://stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf) (англ.), теорвер и статистика – Кибзун. И конечно, более чем достаточный – [список](https://cache-mskstoredata05.cdn.yandex.net/download.cdn.yandex.net/shad/program.pdf) литературы ШАДа. Плюс отличные онлайн-курсы МФТИ и ВШЭ (и не только) на Coursera
-- по Python хватит базового тьюториала типа [CodeAcademy](https://www.codecademy.com/learn/python), также есть авторский [репозиторий](https://github.com/yorko/python_intro) по Python и базовым алгоритмам и структурам данных. Что-то более продвинутое – это, например, [курс](https://compscicenter.ru/courses/python/2015-autumn/) питерского Computer Science Center
-- из технологий (DevOps) перед прохождением курса стоит ознакомиться с GitHub. Тут тоже много всего написано, быстрый и эффективный способ – пройти интерактивный тьюториал прямо в браузере. [Этот](https://try.github.io/levels/1/challenges/1) сойдет. Также стоит ознакомиться с Docker-ом, это чтобы не ставить все ПО, необходимое для прохождения курса, а поставить только Docker-контейнер. Это описано на отдельной [странице](https://github.com/Yorko/mlcourse_open/wiki/Software-requirements-and-Docker-container) Wiki 
