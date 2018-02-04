@@ -1,7 +1,5 @@
 ![ODS stickers](https://github.com/Yorko/mlcourse_open/blob/master/img/ods_stickers.jpg)
 
-:exclamation: 3-ий запуск будет 5 февраля 2018 г., поддержать курс можно на краудфандинговой платформе [Patreon](https://www.patreon.com/ods_mlcourse) :exclamation:
-
 [Анонс](https://habrahabr.ru/company/ods/blog/344044/) курса на Хабре. [Youtube-канал](https://www.youtube.com/playlist?list=PLVlY_7IJCMJdgcCtQfzj5j8OVB_Y0GJCl) c онлайн-трансляциями и записями лекций.
 Курс обсуждается в Slack [OpenDataScience](http://ods.ai/) в канале #mlcourse_open, объявления – в [группе](https://vk.com/club158557357) ВКонтакте.
 
@@ -39,9 +37,8 @@
 13. [Евгений Соколов](https://youtu.be/Dmkx6KGrjx8)
 
 ### Домашние задания
-В 3 запуске курса (с 5-го февраля) задания будут новые
 
-1. Анализ данных по сердечно-сосудистым заболеваниям [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw1_session3_data_analysis_pandas.ipynb?flush_cache=true)
+1. Анализ данных по сердечно-сосудистым заболеваниям, [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw1_session3_data_analysis_pandas.ipynb?flush_cache=true)
 
 
 ## Wiki-страницы этого репозитория:
@@ -52,3 +49,5 @@
  - [Топ-100 1-ой сессии курса](https://github.com/Yorko/mlcourse_open/wiki/Session-1-final-rating-(in-Russian)). 1-я сессия курса прошла с 28 февраля по 10 июня 2017 года – с домашними заданими, соревнованиями, тьюториалами, конкурсами по визуализации и общим рейтингом. Более 500 участников.
  - [Топ-100 2-ой сессии курса](https://github.com/Yorko/mlcourse_open/wiki/Session-2-final-rating-(in-Russian)).  2-я сессия курса прошла с 6 сентября по 17 ноября 2017 года – добавились индивидуальные проекты. Более 1300 участников.
  - [Тьюториалы и проекты](https://github.com/Yorko/mlcourse_open/wiki/Individual-projects-and-tutorials-(in-Russian)). Одним из заданий в курсе было написать тьюториал на одну из тем вокруг машинного обучения и анализа данных и выполнить индивидуальный проект по предложенному плану.
+
+*Поддержать курс можно на краудфандинговой платформе [Patreon](https://www.patreon.com/ods_mlcourse)*
