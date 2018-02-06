@@ -1,14 +1,14 @@
-Тут собраны все активности, за которые можно получить баллы в 3-ей сессии этого курса (с 5 февраля по 15 апреля 2018 г). Текущий рейтинг будет [тут](https://drive.google.com/open?id=1HMn7uA8CwfBoWuDkiJkVomkKkoOVXyIm-vKFZlISotk).
+Тут собраны активности, за которые можно получить баллы в 3-ей сессии этого курса (с 5 февраля по 15 апреля 2018 г). Список будет пополняться. Текущий рейтинг будет [тут](https://drive.google.com/open?id=1HMn7uA8CwfBoWuDkiJkVomkKkoOVXyIm-vKFZlISotk).
 
 План:
-- Домашние задания
-- Соревнование Kaggle Inclass ("Элис")
-- Проект "Элис"
-- Индивидуальный проект
-
+- [Домашние задания](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Домашние-задания)
+- [Соревнование Kaggle Inclass ("Элис")](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Соревнование-kaggle-inclass-Элис)
+- [Проект "Элис"](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Проект-Элис)
+- [Индивидуальный проект](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Индивидуальный-проект)
+– [Тьториалы](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Тьюториалы)
 
 # Домашние задания
-Объявляются в канале #mlcourse_open [Slack ODS](https://opendatascience.slack.com/messages) и в [группе](https://vk.com/mlcourse) ВК, также ссылка дается в README этого репозитория, то есть на его главной странице (переключитесь на "Russian version"). 
+Объявляются в канале #mlcourse_open [Slack ODS](https://opendatascience.slack.com/messages) и в [группе](https://vk.com/mlcourse) ВК, также ссылка дается в README этого репозитория, то есть на его главной странице (переключитесь на ["Russian version"](https://github.com/Yorko/mlcourse_open/wiki/About-the-course-(in-Russian))). 
 
 # Соревнование Kaggle Inclass ("Элис")
 
@@ -147,6 +147,3 @@
 3. Дождаться от @yorko nbviewer-ссылку, кинуть в канал #mlcourse_open ссылку, а также краткое описание, чему посвящен тьюториал. Поставить тег *#tutorial_contest* (обязательно), запинить (т.е. отправить в pinned items)
 
 Баллы за тьюториалы будут начисляться по плюсам (:heavy_plus_sign:) от других участников, за лучший – от 20 до 40 баллов. Дедлайн по публикации тьюториалов – ~ 8 апреля, по голосованию – 15 апреля (то есть число плюсов будет считаться по состоянию на 23:59 15 апреля).
-
-# Контесты по визуализации
-Периодически в канале могут объявляться мини-конкурсы по визуализации как, например, [этот](https://opendatascience.slack.com/archives/C39147V60/p1505855791000242). Найти их можно по #vis_contest
