@@ -42,6 +42,7 @@
 
 
 ## Wiki-страницы этого репозитория:
+ - [Из чего состоит курс](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)). Тут собраны активности, за которые можно получить баллы в 3-ей сессии этого курса (с 5 февраля по 15 апреля 2018 г)
  - [Prerequisites: Python, математика, DevOps](https://github.com/Yorko/mlcourse_open/wiki/Prerequisites:-Python,-math-and-DevOps-(in-Russian)). О том, как лучше подготовиться к прохождению курса, если навыков программирования или знаний математики не хватает.
  - [План совместного прохождения курса cs231n c 23.04.2018](https://github.com/Yorko/mlcourse_open/wiki/Passing-cs231n-together-(in-Russian))
  - [Авторы статей и лекторы](https://github.com/Yorko/mlcourse_open/wiki/Authors-(in-Russian)). Вкратце представляем всех, кто поработал над курсом.
