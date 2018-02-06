@@ -5,7 +5,7 @@
 - [Соревнование Kaggle Inclass ("Элис")](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Соревнование-kaggle-inclass-Элис)
 - [Проект "Элис"](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Проект-Элис)
 - [Индивидуальный проект](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Индивидуальный-проект)
-- [Тьториалы](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Тьюториалы)
+- [Тьюториалы](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Тьюториалы)
 
 # Домашние задания
 Объявляются в канале #mlcourse_open [Slack ODS](https://opendatascience.slack.com/messages) и в [группе](https://vk.com/mlcourse) ВК, также ссылка дается в README этого репозитория, то есть на его главной странице (переключитесь на ["Russian version"](https://github.com/Yorko/mlcourse_open/wiki/About-the-course-(in-Russian))). 
