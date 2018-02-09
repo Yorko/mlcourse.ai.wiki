@@ -1,0 +1,21 @@
+This are all activities accounted for in the 1st session of the course (Feb. 5 – Apr. 20 2018). 
+
+# Assignments
+Announced in the #eng_mlcourse_open channel in OpenDataScience Slack team (fill in [this form](https://docs.google.com/forms/d/1lejiyldtlHxwwDpWiEqFmaUFUOVfkm9BMjoZurR895c/) to join). Check Pinned Items in this channel. Also announced in articles on [Medium](https://medium.com/open-machine-learning-course).
+
+# Competitions
+## Alice
+You’ll try to identify a user on the Internet tracking his/her sequence of attended Web pages. The algorithm to be built will take a webpage session (a sequence of webpages attended consequently by the same person) and predict whether it belongs to some Alice or somebody else.
+
+Rules:
+
+– the maximum number of submissions per day is 5, this is an individual competition, i.e. max team size = 1, team merges are not allowed
+– if you’d like to get credits in our course rating, then rename your team on Kaggle in full accordance with your name in the rating (the rating will appear pretty soon after the 1st assignment’s deadline)
+– if you beat all benchmarks in this competition, you’ll get from 20 to 40 credits (the exact formula will be announced later)
+– up to April 8 (inclusive), different benchmarks may appear, and credits are awarded only to those who beat *all* benchmarks on  private LeaderBoard (ROC AUC is strictly greater than that of all benchmarks) 
+– If you overfitted and suffered from shake-up (so you’ve beaten all benchmarks on public LB but failed to beat all benchmarks on private LB ) – than no offense, there’ll be no credits
+– deadline is ~ April 15, 2018 (this will be re-considered in April)
+– after the deadline, those who beat all benchmarks should upload their reproducible solutions (python scripts) here https://goo.gl/rq9YmY
+– the competition finals as well as the final rating of the course will be published ~ on April 20 (possibly earlier)
+
+To be continued...
