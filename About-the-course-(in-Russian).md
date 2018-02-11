@@ -38,7 +38,8 @@
 
 ### Домашние задания
 
-1. Анализ данных по сердечно-сосудистым заболеваниям, [ipynb](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw1_session3_data_analysis_pandas.ipynb?flush_cache=true)
+1. Анализ данных по сердечно-сосудистым заболеваниям, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw1_session3_data_analysis_pandas.ipynb?flush_cache=true)
+2. Визуальный анализ данных по сердечно-сосудистым заболеваниям,[nbviewer](https://goo.gl/xvDfb4)
 
 
 ## Wiki-страницы этого репозитория:
