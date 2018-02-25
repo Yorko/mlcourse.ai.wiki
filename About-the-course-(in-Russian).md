@@ -41,6 +41,7 @@
 1. Анализ данных по сердечно-сосудистым заболеваниям, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw1_session3_data_analysis_pandas.ipynb?flush_cache=true)
 2. Визуальный анализ данных по сердечно-сосудистым заболеваниям, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw2_session3_visual_data_analysis.ipynb?flush_cache=true). Дедлайн – 18.02.18, 23.59 UTC+3
 3. Деревья решений для классификации и регрессии, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw3_session3_decision_trees.ipynb?flush_cache=true). Дополнительная часть (баллов за нее не будет) – реализация дерева решений, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw3_session3_optional_implement_dt.ipynb?flush_cache=true). Дедлайн – 28.02.18, 23.59 UTC+3
+4. Логистическая регрессия в задаче тегирования вопросов StackOverflow, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw4_session3_stackoverflow_logistic_regression.ipynb?flush_cache=true). Дедлайн – 14.03.18, 23.59 UTC+3
 
 
 ## Wiki-страницы этого репозитория:
