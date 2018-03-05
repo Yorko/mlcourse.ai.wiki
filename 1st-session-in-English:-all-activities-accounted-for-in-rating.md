@@ -18,4 +18,7 @@ Rules:
 - after the deadline, those who beat all benchmarks should upload their reproducible solutions (python scripts) here https://goo.gl/rq9YmY
 - the competition finals as well as the final rating of the course will be published ~ on April 20 (possibly earlier)
 
-To be continued...
+## Medium
+In this competition your task will be to predict the number of "recommendations" for an article published on Medium.
+
+Rules are the same as for Alice competition, the only difference is the link to upload solutions: https://goo.gl/KrEbLU
