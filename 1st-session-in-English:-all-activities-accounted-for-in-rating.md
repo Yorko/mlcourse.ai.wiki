@@ -21,4 +21,4 @@ Rules:
 ## Medium
 In this competition your task will be to predict the number of "recommendations" for an article published on Medium.
 
-Rules are the same as for Alice competition, the only difference is the link to upload solutions: https://goo.gl/KrEbLU
+Rules are the same as for Alice competition, the only difference is the link to upload solutions: https://goo.gl/KrEbLU. And in #mlcourse_open, you can get credits for only one competition that you choose. 
