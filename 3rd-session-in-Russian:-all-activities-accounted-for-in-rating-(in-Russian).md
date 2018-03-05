@@ -2,8 +2,9 @@
 
 План:
 - [Домашние задания](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Домашние-задания)
-- [Соревнование Kaggle Inclass ("Элис")](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Соревнование-kaggle-inclass-Элис)
+- [Соревнование Kaggle Inclass "Элис"](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Соревнование-kaggle-inclass-Элис)
 - [Проект "Элис"](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Проект-Элис)
+- [Соревнование Kaggle Inclass "Медиум"](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Соревнование-kaggle-inclass-Медиум)
 - [Индивидуальный проект](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Индивидуальный-проект)
 - [Тьюториалы](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Тьюториалы)
 
