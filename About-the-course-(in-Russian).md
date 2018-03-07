@@ -44,6 +44,10 @@
 4. Логистическая регрессия в задаче тегирования вопросов StackOverflow, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw4_session3_stackoverflow_logistic_regression.ipynb?flush_cache=true). Дедлайн – 14.03.18, 23.59 UTC+3
 5. Случайный лес и логистическая регрессия в задачах кредитного скоринга и классификации отзывов к фильмам, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw5_session3_rf_logit_scoring_texts.ipynb?flush_cache=true). Дедлайн – 18.03.18, 23.59 UTC+3
 
+### Соревнования Kaggle Inclass Kaggle
+1. Catch Me If You Can: Intruder Detection through Webpage Session Tracking. [Kaggle Inclass](https://www.kaggle.com/c/catch-me-if-you-can-intruder-detection-through-webpage-session-tracking2)
+2. How good is your Medium article? [Kaggle Inclass](https://www.kaggle.com/c/how-good-is-your-medium-article/)
+
 ## Wiki-страницы этого репозитория:
  - [Из чего состоит курс](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)). Тут собраны активности, за которые можно получить баллы в 3-ей сессии этого курса (с 5 февраля по 15 апреля 2018 г)
  - [Prerequisites: Python, математика, DevOps](https://github.com/Yorko/mlcourse_open/wiki/Prerequisites:-Python,-math-and-DevOps-(in-Russian)). О том, как лучше подготовиться к прохождению курса, если навыков программирования или знаний математики не хватает.
