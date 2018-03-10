@@ -1,4 +1,4 @@
-Тут собраны активности, за которые можно получить баллы в 3-ей сессии этого курса (с 5 февраля по 27 апреля 2018 г). Текущий рейтинг [тут](https://drive.google.com/open?id=1HMn7uA8CwfBoWuDkiJkVomkKkoOVXyIm-vKFZlISotk). [Календарь](https://drive.google.com/open?id=1HmgDIGqZi1fMp6gVubkGVMyuckHRENWJ) дедлайнов (формат – .ics)
+Тут собраны активности, за которые можно получить баллы в 3-ей сессии этого курса (с 5 февраля по 27 апреля 2018 г). Текущий рейтинг [тут](https://drive.google.com/open?id=1HMn7uA8CwfBoWuDkiJkVomkKkoOVXyIm-vKFZlISotk). [Календарь](https://goo.gl/VeyfZn) дедлайнов (формат – .ics)
 
 План:
 - [Домашние задания](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Домашние-задания)
