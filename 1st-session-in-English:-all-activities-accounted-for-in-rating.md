@@ -24,7 +24,7 @@ Rules are the same as for Alice competition, the only difference is the link to 
 
 Credits for competitions in our course:
 1. To get credits you have to:
-    - Beat "Assignment 6 baseline" on private leaderboard (to be released on April 23)
+    - Beat "Assignment 6 baseline" on private leaderboard (solutions for A6 are not released until the end of the course)
     - Upload your reproducible solution till April 26
     - Rename your Kaggle team (consisting of one person) in full accordance with your name in the course rating
 2.  - 1 place - 40 credits
