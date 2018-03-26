@@ -44,6 +44,7 @@
 4. Логистическая регрессия в задаче тегирования вопросов StackOverflow, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw4_session3_stackoverflow_logistic_regression.ipynb?flush_cache=true). Дедлайн – 14.03.18, 23.59 UTC+3
 5. Случайный лес и логистическая регрессия в задачах кредитного скоринга и классификации отзывов к фильмам, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw5_session3_rf_logit_scoring_texts.ipynb?flush_cache=true). Дедлайн – 18.03.18, 23.59 UTC+3
 6. Бьем бенчмарки в двух соревнованиях. Часть 1, "Элис", [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw6_part1_alice_beat_baseline.ipynb). Часть 2, "Медиум", [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw6_part2_medium_beat_baseline.ipynb). Дедлайн – 01.04.18, 23.59 UTC+3
+7. Обучение без учителя, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw7_session3_unsupervised_learning.ipynb). Дедлайн – 04.04.18, 23.59 UTC+3
 
 ### Соревнования Kaggle Inclass
 1. Catch Me If You Can: Intruder Detection through Webpage Session Tracking. [Kaggle Inclass](https://www.kaggle.com/c/catch-me-if-you-can-intruder-detection-through-webpage-session-tracking2)
