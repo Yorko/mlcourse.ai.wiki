@@ -1,9 +1,9 @@
 This are all activities accounted for in the 1st session of the course (Feb. 5 – Apr. 27, 2018). 
 
 - [Assignments](https://github.com/Yorko/mlcourse_open/wiki/1st-session-in-English%3A-all-activities-accounted-for-in-rating#assignments)
-- [Competitions]()
- - [Alice](https://github.com/Yorko/mlcourse_open/wiki/1st-session-in-English%3A-all-activities-accounted-for-in-rating#alice)
- - [Medium](https://github.com/Yorko/mlcourse_open/wiki/1st-session-in-English%3A-all-activities-accounted-for-in-rating#medium)
+- Competitions
+  - [Alice](https://github.com/Yorko/mlcourse_open/wiki/1st-session-in-English%3A-all-activities-accounted-for-in-rating#alice)
+  - [Medium](https://github.com/Yorko/mlcourse_open/wiki/1st-session-in-English%3A-all-activities-accounted-for-in-rating#medium)
 - [Kaggle kernels](https://github.com/Yorko/mlcourse_open/wiki/1st-session-in-English%3A-all-activities-accounted-for-in-rating#kaggle-kernels)
 
 ## Assignments
