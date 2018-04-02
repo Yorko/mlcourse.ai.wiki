@@ -1,5 +1,11 @@
 This are all activities accounted for in the 1st session of the course (Feb. 5 – Apr. 27, 2018). 
 
+- [Assignments](https://github.com/Yorko/mlcourse_open/wiki/1st-session-in-English%3A-all-activities-accounted-for-in-rating#assignments)
+- [Competitions]()
+ - [Alice](https://github.com/Yorko/mlcourse_open/wiki/1st-session-in-English%3A-all-activities-accounted-for-in-rating#alice)
+ - [Medium](https://github.com/Yorko/mlcourse_open/wiki/1st-session-in-English%3A-all-activities-accounted-for-in-rating#medium)
+- Kaggle kernels
+
 # Assignments
 Announced in the #eng_mlcourse_open channel in OpenDataScience Slack team (fill in [this form](https://docs.google.com/forms/d/1lejiyldtlHxwwDpWiEqFmaUFUOVfkm9BMjoZurR895c/) to join). Check Pinned Items in this channel. Also announced in articles on [Medium](https://medium.com/open-machine-learning-course).
 
@@ -32,3 +38,20 @@ Credits for competitions in our course:
     - 3 place - 25 credits
     - 4-10 places - 20 credits
 3. The final formula for credits in both competitions is the maximum among credits for Alice and for Medium
+
+# Kaggle kernels
+
+Additional credits are distributed for nice EDA (Exploratory data analysis) in our competitions. Form it as a Kaggle kernel, publish here https://goo.gl/bHME9W or here https://goo.gl/HAXi1Y (Alice or Medium)
+It is possible to include training some models, but only so that the results are not too good :slightly_smiling_face: Alice: AUC < 0.95. Medium: MAE > 1.5. Vote for nice kernels on :kaggle: itself (upvote in the upper right corner). The results will be counted in the end, on the 22nd of April.
+
+1 place - 10 points
+2 place - 7 points
+3rd place - 4 points
+4 place - 2 points
+5 place - 1 point.
+
+For each competition.
+
+Requirements (once again):
+- team name should be cooncide with the name in our course rating
+- results on LB should not exceed the above thresholds, without spoilers pliz, these competitions will still be used in future
