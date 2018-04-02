@@ -41,14 +41,14 @@ Credits for competitions in our course:
 
 ## Kaggle kernels
 
-Additional credits are distributed for nice EDA (Exploratory data analysis) in our competitions. Form it as a Kaggle kernel, publish here https://goo.gl/bHME9W or here https://goo.gl/HAXi1Y (Alice or Medium)
-It is possible to include training some models, but only so that the results are not too good :slightly_smiling_face: Alice: AUC < 0.95. Medium: MAE > 1.5. Vote for nice kernels on :kaggle: itself (upvote in the upper right corner). The results will be counted in the end, on the 22nd of April.
+Additional credits are distributed for nice EDA (Exploratory data analysis) in our competitions. Form it as a Kaggle kernel, publish [here](https://goo.gl/bHME9W) or [here](https://goo.gl/HAXi1Y)  (Alice or Medium)
+It is possible to include training some models, but only so that the results are not too good :slightly_smiling_face: Alice: AUC < 0.95. Medium: MAE > 1.5. Vote for nice kernels on Kaggle itself (upvote in the upper right corner). The results will be counted in the end, on the 22nd of April.
 
-1 place - 10 points
-2 place - 7 points
-3rd place - 4 points
-4 place - 2 points
-5 place - 1 point.
+- 1-st place - 10 credits
+- 2-nd place - 7 credits
+- 3-rd place - 4 credits
+- 4-th place - 2 credits
+- 5-th place - 1 credits
 
 For each competition.
 
