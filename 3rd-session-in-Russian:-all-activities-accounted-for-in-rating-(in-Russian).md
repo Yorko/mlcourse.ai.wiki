@@ -8,6 +8,7 @@
 - [Соревнование Kaggle Inclass "Чеки"](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Соревнование-kaggle-inclass-Чеки)
 - [Индивидуальный проект](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Индивидуальный-проект)
 - [Тьюториалы](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Тьюториалы)
+- [Конкурс кернелов в соревнованиях]()
 
 # Домашние задания
 Объявляются в канале #mlcourse_open [Slack ODS](https://opendatascience.slack.com/messages) и в [группе](https://vk.com/mlcourse) ВК, также ссылка дается в README этого репозитория, то есть на его главной странице (переключитесь на ["Russian version"](https://github.com/Yorko/mlcourse_open/wiki/About-the-course-(in-Russian))). 
@@ -171,3 +172,20 @@
 3. Дождаться от @yorko nbviewer-ссылку, кинуть в канал #mlcourse_open ссылку, а также краткое описание, чему посвящен тьюториал. Поставить тег *#tutorial_contest* (обязательно), запинить (т.е. отправить в pinned items)
 
 Баллы за тьюториалы будут начисляться по плюсам (:heavy_plus_sign:) от других участников, за лучший – от 20 до 40 баллов. Дедлайн по публикации тьюториалов – 24 апреля, по голосованию – 26 апреля (то есть число плюсов будет считаться по состоянию на 23:59 26 апреля).
+
+# Конкурс кернелов в соревнованиях
+
+Дополнительные баллы можно набрать за EDA (Exploratory data analysis) в наших соревнованиях. Оформляете как Kaggle kernel на :uk:  (*обязательно* на английском), публикуете [тут](https://www.kaggle.com/c/catch-me-if-you-can-intruder-detection-through-webpage-session-tracking2/kernels) (или в аналогичных вкладках соревнований “Медиум” и “Чеки“). Можно и с обучением моделей, но только чтоб результаты не были слишком хорошими: Элис: AUC < 0.95. Медиум: MAE > 1.5. Чеки: logloss > 0.6. За хорошие кернелы голосуйте на самом :kaggle: (upvote в правом верхнем углу). Результаты посчитаем в конце, 22-го апреля.
+
+1 место – 10 баллов
+2 место – 7 баллов
+3 место – 4 балла
+4 место – 2 балла
+5 место – 1 балл.
+
+И так в каждом из 3-х соревнований.
+
+Требования (еще раз):
+- анлглийский язык (постарайтесь не “фром май харт“, хотя это, уже пожелание, а не требование)
+- так же точно, команда должна называться в соответствии с рейтингом
+- результаты на LB не должны превышаться указанных выше порогов, без спойлеров пожалуйста, эти соревнования еще буду задействованы в дальнейшем
