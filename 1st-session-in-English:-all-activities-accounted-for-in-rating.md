@@ -4,13 +4,13 @@ This are all activities accounted for in the 1st session of the course (Feb. 5 â
 - [Competitions]()
  - [Alice](https://github.com/Yorko/mlcourse_open/wiki/1st-session-in-English%3A-all-activities-accounted-for-in-rating#alice)
  - [Medium](https://github.com/Yorko/mlcourse_open/wiki/1st-session-in-English%3A-all-activities-accounted-for-in-rating#medium)
-- Kaggle kernels
+- [Kaggle kernels](https://github.com/Yorko/mlcourse_open/wiki/1st-session-in-English%3A-all-activities-accounted-for-in-rating#kaggle-kernels)
 
-# Assignments
+## Assignments
 Announced in the #eng_mlcourse_open channel in OpenDataScience Slack team (fill in [this form](https://docs.google.com/forms/d/1lejiyldtlHxwwDpWiEqFmaUFUOVfkm9BMjoZurR895c/) to join). Check Pinned Items in this channel. Also announced in articles on [Medium](https://medium.com/open-machine-learning-course).
 
-# Competitions
-## Alice
+## Competitions
+### Alice
 Youâ€™ll try to identify a user on the Internet tracking his/her sequence of attended Web pages. The algorithm to be built will take a webpage session (a sequence of webpages attended consequently by the same person) and predict whether it belongs to some Alice or somebody else.
 
 Rules:
@@ -23,7 +23,7 @@ Rules:
 - after the deadline, till April 26, 2018 ,those who beat all benchmarks should upload their reproducible solutions (python scripts) here https://goo.gl/rq9YmY
 - the competition finals as well as the final rating of the course will be published on April 27
 
-## Medium
+### Medium
 In this competition your task will be to predict the number of "recommendations" for an article published on Medium.
 
 Rules are the same as for Alice competition, the only difference is the link to upload solutions: https://goo.gl/KrEbLU. And in #mlcourse_open, you can get credits for only one competition that you choose. 
@@ -39,7 +39,7 @@ Credits for competitions in our course:
     - 4-10 places - 20 credits
 3. The final formula for credits in both competitions is the maximum among credits for Alice and for Medium
 
-# Kaggle kernels
+## Kaggle kernels
 
 Additional credits are distributed for nice EDA (Exploratory data analysis) in our competitions. Form it as a Kaggle kernel, publish here https://goo.gl/bHME9W or here https://goo.gl/HAXi1Y (Alice or Medium)
 It is possible to include training some models, but only so that the results are not too good :slightly_smiling_face: Alice: AUC < 0.95. Medium: MAE > 1.5. Vote for nice kernels on :kaggle: itself (upvote in the upper right corner). The results will be counted in the end, on the 22nd of April.
