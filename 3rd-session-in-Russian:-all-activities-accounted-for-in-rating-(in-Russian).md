@@ -8,7 +8,7 @@
 - [Соревнование Kaggle Inclass "Чеки"](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Соревнование-kaggle-inclass-Чеки)
 - [Индивидуальный проект](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Индивидуальный-проект)
 - [Тьюториалы](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Тьюториалы)
-- [Конкурс кернелов в соревнованиях]()
+- [Конкурс кернелов в соревнованиях](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)#Конкурс-кернелов-в-соревнованиях)
 
 # Домашние задания
 Объявляются в канале #mlcourse_open [Slack ODS](https://opendatascience.slack.com/messages) и в [группе](https://vk.com/mlcourse) ВК, также ссылка дается в README этого репозитория, то есть на его главной странице (переключитесь на ["Russian version"](https://github.com/Yorko/mlcourse_open/wiki/About-the-course-(in-Russian))). 
