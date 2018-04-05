@@ -46,6 +46,7 @@
 5. Случайный лес и логистическая регрессия в задачах кредитного скоринга и классификации отзывов к фильмам, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw5_session3_rf_logit_scoring_texts.ipynb?flush_cache=true). Дедлайн – 18.03.18, 23.59 UTC+3
 6. Бьем бенчмарки в двух соревнованиях. Часть 1, "Элис", [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw6_session3_part1_alice_beat_baseline.ipynb). Часть 2, "Медиум", [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw6_session3_part2_medium_beat_baseline.ipynb). Дедлайн – 01.04.18, 23.59 UTC+3
 7. Обучение без учителя, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw7_session3_unsupervised_learning.ipynb). Дедлайн – 04.04.18, 23.59 UTC+3
+8. Vowpal Wabbit и вопросы StackOverflow, [nbviewer](https://github.com/Yorko/mlcourse_open/blob/master/jupyter_russian/topic08_sgd_hashing_vowpal_wabbit/session3_hw8_vw_stackoverflow_tags_10mln.ipynb?flush_cache=true). Дедлайн – 15.04.18, 23.59 UTC+3
 
 ### Соревнования Kaggle Inclass
 1. Catch Me If You Can: Intruder Detection through Webpage Session Tracking. [Kaggle Inclass](https://www.kaggle.com/c/catch-me-if-you-can-intruder-detection-through-webpage-session-tracking2)
