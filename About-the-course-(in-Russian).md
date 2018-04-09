@@ -48,6 +48,7 @@
 7. Обучение без учителя, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw7_session3_unsupervised_learning.ipynb). Дедлайн – 04.04.18, 23.59 UTC+3
 8. Vowpal Wabbit и вопросы StackOverflow, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw8_session3_vw_stackoverflow_tags_10mln.ipynb?flush_cache=true). Дедлайн – 15.04.18, 23.59 UTC+3
 9. Временные ряды, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw9_session3_time_series.ipynb?flush_cache=true). Дедлайн – 15.04.18, 23.59 UTC+3
+10. Градиентный бустинг и прогнозирование задержек вылетов, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/homeworks/hw10_session3_flight_delays_kaggle.ipynb). Дедлайн – 22.04.18, 23.59 UTC+3
 
 ### Соревнования Kaggle Inclass
 1. Catch Me If You Can: Intruder Detection through Webpage Session Tracking. [Kaggle Inclass](https://www.kaggle.com/c/catch-me-if-you-can-intruder-detection-through-webpage-session-tracking2)
