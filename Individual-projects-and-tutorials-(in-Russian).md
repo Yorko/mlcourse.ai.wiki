@@ -26,7 +26,7 @@
 - Николай Малюхин (@Nikolay Malukhin). "Подготовка датасета при помощи Talend Open Studio for Data Integration.". [nbviewer](http://nbviewer.jupyter.org/github/nikolay-malukhin/ML/blob/master/Dataset%20preparation%20with%20TOS%20.ipynb), [slack](https://opendatascience.slack.com/archives/C39147V60/p1510188255000141)
 
 # Индивидуальные проекты 
-Правила и критерии оценки описаны [тут](https://goo.gl/7oVhjs).
+Правила и критерии оценки описаны [тут](https://github.com/Yorko/mlcourse_open/wiki/3rd-session-in-Russian:-all-activities-accounted-for-in-rating-(in-Russian)).
 ## 2 сессия
 1. Андрей Куценко (@anti111). "Прогноз успеваемости школьников", [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/projects_individual/project_school_grades_prediction_anti111.ipynb)
 2. Дмитрий Кустиков (@waniz). "Исследование данных [соревнования](https://www.kaggle.com/ludobenistant/hr-analytics/) Human Resources Analytics", [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/projects_individual/project_human_resources_analytics_waniz.ipynb)
