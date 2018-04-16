@@ -39,7 +39,7 @@
 1. Маловичко Галина, [LinkedIn](https://www.linkedin.com/in/malovichko/)
 1. Песков Роман, [LinkedIn](https://www.linkedin.com/in/romanpeskov/), [e-mail](mailto://peskovrn@gmail.com)
 1. Черкес Никита Викторович, [e-mail](mailto://paralid@gmail.com)
-1. Шерешевский Дмитрий Изяславович, [e-mail](mailto://d.shereshevskiy@gmail.com) 
+1. Шерешевский Дмитрий Изяславович, [e-mail](mailto://d.shereshevskiy@gmail.com), [LinkedIn](https://www.linkedin.com/in/dmitry-shereshevskiy/)
 1. Барыков Вадим Юрьевич, [GitHub](https://github.com/Reshalkin), [Kaggle](https://www.kaggle.com/reshalkin), [e-mail](mailto://q-mind@yandex.ru) 
 1. Уваров Александр Олегович
 1. Валиуллин Адель Марсович [e-mail](mailto://adel.valiullin@gmail.com)
