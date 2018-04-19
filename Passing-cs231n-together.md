@@ -14,7 +14,7 @@ There are 3 big and tough assignments in this course. We’ll have deadlines and
 In the original course they've got [projects](http://cs231n.stanford.edu/project.html).
 You can also complete one, but actually, lectures and assignments is already a good workload.
 To do smth more, I propose 3 variants:
-- a personal pet-project (will be nice to show in your portfolio) [here](https://digits-draw-recognize.herokuapp.com/) is an example by @artgor and a [description](https://habrahabr.ru/company/ods/blog/335998/) in :ru: https://digits-draw-recognize.herokuapp.com/ (you can translate it, but the app is self-explanatory)
+- a personal pet-project (will be nice to show in your portfolio) [here](https://digits-draw-recognize.herokuapp.com/) is an example by @artgor and a [description](https://habrahabr.ru/company/ods/blog/335998/) in :ru: (you can translate it, but the app is self-explanatory)
 - a Kaggle competition. Maybe a playground one, to start with. This one, persay: ["Dog Breed Identification"](https://www.kaggle.com/c/dog-breed-identification) :dog2: :dog:
 - our Kaggle Inclass competitions – [CIFAR 10](https://www.kaggle.com/c/ods-class-cs231n/) and Tiny Imagenet (to appear soon)
 
