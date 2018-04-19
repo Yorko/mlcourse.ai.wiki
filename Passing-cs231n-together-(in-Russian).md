@@ -4,7 +4,7 @@
 - Собственно, [курс](http://cs231n.stanford.edu/)
 - Видеолекции – [youtube-канал](https://goo.gl/pcj7c8)
 - Про пререквизиты, структуру курса и т.д. – в 1-ой видеолекции
-- [Соревнование](https://www.kaggle.com/c/opendatascience-class-cs231n) с данными [CIFAR10](https://www.cs.toronto.edu/~kriz/cifar.html) – 50K трейн, 10K тест, контест тренировочный
+- [Соревнование](https://www.kaggle.com/c/ods-class-cs231n/) с данными [CIFAR10](https://www.cs.toronto.edu/~kriz/cifar.html) – 50K трейн, 10K тест, контест тренировочный
 
 **Домашние задания**
 
@@ -16,7 +16,7 @@
 Предлагается 3 варианта:
 - сделать что-то свое крутое, самостоятельно или в команде. Все как в [описании](http://cs231n.stanford.edu/project.html) проектов cs231n
 - навалиться всем вместе на какое-нибудь относительно простое DL-соревнование
-- если запала на первые 2 варианта нет, то поучаствовать в [соревновании ](https://www.kaggle.com/c/opendatascience-class-cs231n) на Kaggle Inclass с CIFAR
+- если запала на первые 2 варианта нет, то поучаствовать в [соревновании](https://www.kaggle.com/c/ods-class-cs231n/) на Kaggle Inclass с CIFAR
 
 **Железо**
 
