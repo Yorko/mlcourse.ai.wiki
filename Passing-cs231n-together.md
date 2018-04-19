@@ -1,3 +1,5 @@
+Definitely, one of the best courses on Deep Learning. We are going to study together. 
+
 **Main links**
 - The course itself http://cs231n.stanford.edu/
 - Video-lectures (youtube channel) https://goo.gl/pcj7c8
@@ -5,9 +7,11 @@
 - Smth is going to appear here as well https://github.com/Yorko/mlcourse_open/tree/master/class_cs231n
 
 **Assignments**
+
 There are 3 big and tough assignments in this course. We’ll have deadlines and exemplar solutions (by me or smb else) to be discussed. You can show your progress here https://goo.gl/5kECgd
 
 **Competitions & projects**
+
 In the original course they have projects http://cs231n.stanford.edu/project.html
 You can also make one, but actually, lectures and assignments is already a good workload.
 To do smth more, I propose 3 variants:
