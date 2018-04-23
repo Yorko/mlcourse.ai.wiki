@@ -24,4 +24,4 @@ Authors claim that you can pass the course even with typical hardware. However, 
 
 **1st 2 weeks**
 - first 4 lectures
-- [1st assignment](http://cs231n.github.io/assignments2018/assignment1/). Upload your solution [here](https://goo.gl/jHbRCm). Deadline: May 20. (edited)
+- [1st assignment](http://cs231n.github.io/assignments2018/assignment1/). Upload your solution [here](https://goo.gl/jHbRCm). Deadline: May 20.
