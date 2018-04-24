@@ -168,8 +168,8 @@
 
 Опубликовать надо следующим образом: 
 1. Написать свою предполагаемую тему в [гугл-доке](https://goo.gl/ZzNuUN)
-2. Сделать pull request с тьюториалом в виде Jupyter-тетрадки [сюда](https://github.com/Yorko/mlcourse_open/tree/master/jupyter_russian/tutorials). Там же лежит образец [tutorial_template.ipynb](https://github.com/Yorko/mlcourse_open/blob/master/jupyter_russian/tutorials/tutorial_template.ipynb). При пул реквесте соблюдайте структуру репозитория (данные – в data, картинки – в img), большие файлы (скажем, больше 5 Mb) не надо комитить – лучше ссылку на данные дать в тетрадке. И естественно, перед этим обновите свою версию репозитория
-3. Дождаться от @yorko nbviewer-ссылку, кинуть в канал #mlcourse_open ссылку, а также краткое описание, чему посвящен тьюториал. Поставить тег *#tutorial_contest* (обязательно), запинить (т.е. отправить в pinned items)
+2. Сделать pull request с тьюториалом в виде Jupyter-тетрадки [сюда](https://github.com/Yorko/mlcourse_open/tree/master/jupyter_russian/tutorials). Там же лежит образец [tutorial_template.ipynb](https://github.com/Yorko/mlcourse_open/blob/master/jupyter_russian/tutorials/tutorial_template.ipynb). При пул реквесте соблюдайте структуру репозитория (данные – в data, картинки – в img), файлы размером больше 5 Mb не надо комитить – лучше ссылку на данные дать в тетрадке. И естественно, перед этим обновите свою версию репозитория
+3. После того как pull request принят, надо на http://nbviewer.jupyter.org/ сделать nbviewer-ссылку, кинуть в канал #mlcourse_open ссылку, а также краткое описание, чему посвящен тьюториал. Также поставить тег *#tutorial_contest* (обязательно) и запинить (т.е. отправить в pinned items)
 
 Баллы за тьюториалы будут начисляться по плюсам (:heavy_plus_sign:) от других участников, за лучший – от 20 до 40 баллов. Дедлайн по публикации тьюториалов – 24 апреля, по голосованию – 26 апреля (то есть число плюсов будет считаться по состоянию на 23:59 26 апреля).
 
