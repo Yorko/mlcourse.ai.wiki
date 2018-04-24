@@ -1,4 +1,4 @@
-This are all activities accounted for in the 1st session of the course (Feb. 5 – Apr. 27, 2018). 
+This are all activities accounted for in the 1st session of the course (Feb. 5 – Apr. 26, 2018). 
 
 - [Assignments](https://github.com/Yorko/mlcourse_open/wiki/1st-session-in-English%3A-all-activities-accounted-for-in-rating#assignments)
 - Competitions
@@ -20,7 +20,7 @@ Rules:
 - up to April 15 (inclusive), different benchmarks may appear, and credits are awarded only to those who beat *all* benchmarks on  private LeaderBoard (ROC AUC is strictly greater than that of all benchmarks) 
 - if you overfitted and suffered from shake-up (so you’ve beaten all benchmarks on public LB but failed to beat all benchmarks on private LB ) – than no offense, there’ll be no credits
 - deadline is April 23, 2018 
-- after the deadline, till April 26, 2018 ,those who beat all benchmarks should upload their reproducible solutions (python scripts) [here](https://goo.gl/rq9YmY)
+- after the deadline, till April 25, 2018 (23.59 CEST) ,those who beat all benchmarks should upload their reproducible solutions (python scripts) [here](https://goo.gl/rq9YmY)
 - the competition finals as well as the final rating of the course will be published on April 27
 
 ### Medium
@@ -31,7 +31,7 @@ Rules are the same as for Alice competition, the only difference is the [link](h
 Credits for competitions in our course:
 1. To get credits you have to:
     - Beat "Assignment 6 baseline" on private leaderboard (solutions for A6 are not released until the end of the course)
-    - Upload your reproducible solution till April 26
+    - Upload your reproducible solution till April 25 (23.59 CEST)
     - Rename your Kaggle team (consisting of one person) in full accordance with your name in the course rating
 2.  - 1 place - 40 credits
     - 2 place - 30 credits
