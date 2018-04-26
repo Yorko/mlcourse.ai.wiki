@@ -20,7 +20,7 @@ Rules:
 - up to April 15 (inclusive), different benchmarks may appear, and credits are awarded only to those who beat *all* benchmarks on  private LeaderBoard (ROC AUC is strictly greater than that of all benchmarks) 
 - if you overfitted and suffered from shake-up (so you’ve beaten all benchmarks on public LB but failed to beat all benchmarks on private LB ) – than no offense, there’ll be no credits
 - deadline is April 23, 2018 
-- after the deadline, till April 25, 2018 (23.59 CEST) ,those who beat all benchmarks should upload their reproducible solutions (python scripts) [here](https://www.dropbox.com/request/brv4iV9IjlZp3Am6vLRl)
+- after the deadline, till April 25, 2018 (23.59 CEST), those who beat all benchmarks should upload their reproducible solutions (python scripts) [here](https://www.dropbox.com/request/brv4iV9IjlZp3Am6vLRl)
 - the competition finals as well as the final rating of the course will be published on April 27
 
 ### Medium
