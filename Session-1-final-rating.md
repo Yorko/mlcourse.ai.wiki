@@ -1,0 +1,13 @@
+![](https://github.com/Yorko/mlcourse_open/blob/master/img/ods_stickers.jpg)
+## Top-10 performers in the 1st English session of the Open Machine Learning Course by OpenDataScience
+(according to the final rating based on assignments and Kaggle competitions. The session took place from Feb 6 till April 27, 2018, there were about 200 participants)
+1. Yevgeni Berkovitch, [LinkedIn](https://www.linkedin.com/in/yberkovitch/), [e-mail](mailto://taoberkovitch@gmail.com)
+1. Alex Lee, [GitHub](https://github.com/alwc), [LinkedIn](https://www.linkedin.com/in/alexwclee/), [e-mail](mailto://alwc90@gmail.com)
+1. Sümeyra Bedir, [GitHub](https://github.com/smyrbdr), [LinkedIn](https://www.linkedin.com/in/sumeyrabedir), [e-mail](mailto://smyrbdr@gmail.com)
+1. Mikhail Romanov, [LinkedIn](https://www.linkedin.com/in/mikhail-romanov-903aa7a0/), [e-mail](mikhail@buzzwoo.de)
+1. Muhammed Tan, [GitHub](https://github.com/intelmt), [LinkedIn](https://www.linkedin.com/in/muhammedtan), [e-mail](mailto://tanmuhammed@gmail.com)
+1. Ivan Reznikov, [LinkedIn](https://www.linkedin.com/in/reznikovivan/), [e-mail](mailto://ivanreznikov@gmail.com)
+1. Aditya Soni, [GitHub](https://github.com/AdityaSoni19031997), [LinkedIn](https://www.linkedin.com/in/aditya-soni-0505a9124/), [e-mail](mailto://adityafast.ai@gmail.com)
+1. Artem Kalchenko, [GitHub](https://github.com/kalkolab), [LinkedIn](https://www.linkedin.com/in/artem-kalchenko), [e-mail](mailto://artem@kalko.me)
+1. Nastassia Ryabkova, [GitHub](https://github.com/nastassiaryabkova), [LinkedIn](http://www.linkedin.com/in/nastassiaryabkova), [e-mail](mailto://nastassia.ryabkova@gmail.com)
+1. Henrique Silva, [GitHub](https://github.com/henriqueribeiro), [LinkedIn](www.linkedin.com/in/henrique-ribeiro-silva), [e-mail](mailto://henrique.rd.silva@gmail.com)
