@@ -1,4 +1,5 @@
 ![](https:github.com/Yorko/mlcourse_open/blob/master/img/ods_stickers.jpg)
+
 ## Топ 100 участников открытого курса OpenDataScience по машинному обучению
 (по финальному рейтингу, в порядке убывания баллов. В третьем запуске было 1826 участников, курс прошел в феврале-апреле 2018 года)
 1. Петухов Дмитрий, [GitHub](https://github.com/jandevel), [LinkedIn](https://www.linkedin.com/in/dmitpetukhov), [e-mail](mailto:dmit.petukhov@gmail.com)
