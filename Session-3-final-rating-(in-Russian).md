@@ -96,7 +96,7 @@
 1. Константин Кравченко
 1. Горбатюк Сергей Петрович
 1. Летенко Иван Дмитриевич
-1. Нигматуллин Ранис Нафисович, [GitHub](https://github.com/Ran1s), [e-mail](mailto:ranixxzz@gmail.com), [IG](https://www.instagram.com/ran1s/)
+1. Нигматуллин Ранис Нафисович, [GitHub](https://github.com/Ran1s), [e-mail](mailto:ranixxzz@gmail.com)
 1. Копцов Дмитрий Владимирович
 1. Пекичева Юлия Борисовна, [LinkedIn](https://www.linkedin.com/in/yulia-melnikova-00654172/), [e-mail](mailto:yuliamel@mail.ru)
 1. Борисов Артём Александрович, [Bitbucket](https://bitbucket.org/Amphyby/), [LinkedIn](https://www.linkedin.com/in/artiom-borisov-1a3795144/), [e-mail](mailto:amphyby@yandex.ru)
