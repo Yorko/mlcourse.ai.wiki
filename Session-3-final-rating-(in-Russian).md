@@ -19,7 +19,7 @@
 1. Чигин Сергей Олегович, [LinkedIn](https://www.linkedin.com/in/sergeychigin/)
 1. Куликов Павел Викторович, [GitHub](https://github.com/Kulikovpavel), [LinkedIn](https://www.linkedin.com/in/pavel-kulikov-55331651/), [e-mail](mailto:kulikovpavel@gmail.com)
 1. Некрасова Татьяна Валерьевна, [e-mail](mailto:gntv1977@gmail.com)
-1. Илья Чернов, [GitHub](https://github.com/ch3rn0v), [LinkedIn](https://www.linkedin.com/in/chernovilya/), [e-mail](mailto:ilya.v.chernov@gmail.com)
+1. Ilya Chernov, [GitHub](https://github.com/ch3rn0v), [LinkedIn](https://www.linkedin.com/in/chernovilya/), [e-mail](mailto:ilya.v.chernov@gmail.com)
 1. Прохоров Павел Владимирович, [GitHub](https://github.com/pavelvpster), [e-mail](mailto:pavelvpster@gmail.com)
 1. Артамонов Игорь Михайлович, [LinkedIn](https://www.linkedin.com/in/igor-artamonov), [e-mail](mailto:iartamonov@gmail.com)
 1. Осипова Зоя Анатольевна, [LinkedIn](https://www.linkedin.com/in/zoyaosipova/), [e-mail](mailto:azured@yandex.ru)
