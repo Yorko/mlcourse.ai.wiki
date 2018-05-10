@@ -26,7 +26,7 @@
 1. Спирин Егор Сергеевич, [GitHub](https://github.com/Voudy), [e-mail](mailto:egor@spirin.tech)
 1. Коломиец Сергей Иванович, [GitHub](https://github.com/SerK0), [e-mail](mailto:s_kolomiyets@mail.ru)
 1. Потапов Даниил Сергеевич, [LinkedIn](https://www.linkedin.com/in/daniel-potapov/)
-1. Ничипоренко Александр Владимирович
+1. Ничипоренко Александр Владимирович, [GitHub](https://github.com/alexnich), [LinkedIn](https://www.linkedin.com/in/alexnich/), [e-mail](mailto:avnichiporenko@gmail.com)
 1. Трофимов Артём Владимирович, [GitHub](https://github.com/atrof), [LinkedIn](https://www.linkedin.com/in/artyomtrofimov), [e-mail](mailto:avtrrr@gmail.com)
 1. Нечаев Дмитрий Васильевич, [GitHub](https://github.com/ndv87), [LinkedIn](https://www.linkedin.com/in/dmitry-nechaev-948620150), [e-mail](mailto:faust.666@bk.ru)
 1. Трофимов Кирилл Александрович, [GitHub](https://github.com/antikov), [e-mail](mailto:crazytraffic@gmail.com)
