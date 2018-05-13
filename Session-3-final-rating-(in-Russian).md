@@ -56,7 +56,7 @@
 1. Белоконь Сергей Олегович, [GitHub](https://github.com/n1wh), [LinkedIn](https://www.linkedin.com/in/serg-bilokon-588117160/)
 1. Иванов Алексей Анатольевич
 1. Суббота Александр Вячеславович, [GitHub](https://github.com/alexsubota), [LinkedIn](https://www.linkedin.com/in/alexander-subota-7a231114a/), [e-mail](mailto:alex.subota.m@gmail.com)
-1. Ширяева Екатерина Игоревна
+1. Ширяева Екатерина Игоревна, [LinkedIn](https://www.linkedin.com/in/ekaterina-shiryaeva-7381818/), [e-mail](mailto:katya.shiryaeva@gmail.com)
 1. Кирилл Романов, [GitHub](https://github.com/kvr777), [LinkedIn](https://www.linkedin.com/in/kirill-romanov-4682527), [e-mail](mailto:kirill.v.romanov@gmail.com)
 1. Еремина Мария Антоновна, [e-mail](mailto:maryeeremina@gmail.com)
 1. Маскаев Дмитрий Герасимович, [e-mail](mailto:maska666@rambler.ru)
