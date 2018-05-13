@@ -39,7 +39,7 @@
 
 ### Домашние задания
 
-Демо-версия будет в мае 2018-го. 
+Демо-версия будет в конце июня 2018-го. 
 
 ### Соревнования Kaggle Inclass
 1. Catch Me If You Can: Intruder Detection through Webpage Session Tracking. [Kaggle Inclass](https://www.kaggle.com/c/catch-me-if-you-can-intruder-detection-through-webpage-session-tracking2)
