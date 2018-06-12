@@ -38,8 +38,9 @@
 14. [Дмитрий Ветров](https://habrahabr.ru/post/350806/)
 
 ### Домашние задания
+Актуальные задания будут объявляться раз в неделю при очередной сессии курса. Тут вы найдете демо-версии заданий:
 
-Демо-версия будет в конце июня 2018-го. 
+1. Анализ данных по доходу населения UCI Adult, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/assignments_demo/assignment01_adult_pandas.ipynb)
 
 ### Соревнования Kaggle Inclass
 1. Catch Me If You Can: Intruder Detection through Webpage Session Tracking. [Kaggle Inclass](https://www.kaggle.com/c/catch-me-if-you-can-intruder-detection-through-webpage-session-tracking2)
