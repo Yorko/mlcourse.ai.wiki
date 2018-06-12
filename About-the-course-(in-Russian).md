@@ -41,6 +41,15 @@
 Актуальные задания будут объявляться раз в неделю при очередной сессии курса. Тут вы найдете демо-версии заданий:
 
 1. Анализ данных по доходу населения UCI Adult, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/assignments_demo/assignment01_adult_pandas.ipynb)
+2. Визуальный анализ данных о публикациях на Хабрахабре, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/assignments_demo/assignment02_habr_visual_analysis.ipynb)
+3. Деревья решений в игрушечной задаче и на данных Adult репозитория UCI, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/assignments_demo/assignment03_decision_trees.ipynb)
+4. Прогнозирование популярности статей на TechMedia (Хабр) с помощью линейных моделей, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/assignments_demo/assignment04_habr_popularity_ridge.ipynb)
+5. Логистическая регрессия и случайный лес в задаче кредитного скоринга, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/assignments_demo/assignment05_logit_rf_credit_scoring.ipynb)
+6. Линейная регрессия, Lasso и RF-регрессия в задаче по определению качества вина, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/assignments_demo/assignment06_regression_wine.ipynb)
+7. Обучение без учителя: метод главных компонент и кластеризация, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/assignments_demo/assignment07_unsupervised_learning.ipynb)
+8. Реализация алгоритмов онлайн-обучения, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/assignments_demo/assignment08_implement_sgd.ipynb)
+9. Анализ временных рядов, [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/assignments_demo/assignment09_time_series.ipynb?flush_cache=true)
+10. Прогнозирование задержек вылетов ([соревнование](https://www.kaggle.com/c/flight-delays-2017) Kaggle Inclass), [nbviewer](http://nbviewer.jupyter.org/github/Yorko/mlcourse_open/blob/master/jupyter_russian/assignments_demo/assignment10_flight_delays_kaggle.ipynb)
 
 ### Соревнования Kaggle Inclass
 1. Catch Me If You Can: Intruder Detection through Webpage Session Tracking. [Kaggle Inclass](https://www.kaggle.com/c/catch-me-if-you-can-intruder-detection-through-webpage-session-tracking2)
