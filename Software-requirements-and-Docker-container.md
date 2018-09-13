@@ -28,4 +28,7 @@ Typically, Docker containers need a lot of disk space
 
 Docker [documentation](https://docs.docker.com/engine/getstarted/) is full of concise and clear examples. 
 
+# Jupyter
+Regardless of the environment (pip, Azure/Kaggle Kernels or Docker), you'll work with Jupyter notebooks. If new to this, take a look at [jupyter.org](http://jupyter.org/). In a nutshell, this is a way of mixing code, graphics, markdown, latex etc. in single development environment. Perfect for sharing your work/ideas, for prototyping and for working with educative materials. 
 
+To start working with course materials (i.e. Jupyter notebooks), download/clone this repo and run `jupyter-notebook` from the downloaded directory mlcourse.ai.
