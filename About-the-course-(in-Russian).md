@@ -1,13 +1,13 @@
 ![ODS stickers](https://github.com/Yorko/mlcourse_open/blob/master/img/ods_stickers.jpg)
 
-[Анонс](https://habrahabr.ru/company/ods/blog/344044/) курса на Хабре. [Youtube-канал](https://www.youtube.com/playlist?list=PLVlY_7IJCMJdgcCtQfzj5j8OVB_Y0GJCl) c онлайн-трансляциями и записями лекций.
-Курс обсуждается в Slack [OpenDataScience](http://ods.ai/) в канале #mlcourse_open, объявления – в [группе](https://vk.com/mlcourse) ВКонтакте.
+Основной сайт курса - [mlcourse.ai](mlcourse.ai). [Анонс](https://habrahabr.ru/company/ods/blog/344044/) курса на Хабре. [Youtube-канал](https://www.youtube.com/playlist?list=PLVlY_7IJCMJdgcCtQfzj5j8OVB_Y0GJCl) c онлайн-трансляциями и записями лекций.
+Курс проводится на английском языке, обсуждается в Slack [OpenDataScience](http://ods.ai/) в канале **#mlcourse_ai**. Но также для желающих есть канал **#mlcourse_ai_rus** и объявления – в [группе](https://vk.com/mlcourse) ВКонтакте.
 
-Цель курса – развить понимание основных концепций машинного обучения (теория) и дать навыки его использования (практика). Поэтому статьи не без математики и поэтому в курсе множество активностей: домашние задания, соревнования на Kaggle Inclass, слушатели сами пишут [тьюториалы](https://github.com/Yorko/mlcourse_open/wiki/Individual-projects-and-tutorials-(in-Russian)) по интересным темам и выполняют [индивидуальные проекты](https://github.com/Yorko/mlcourse_open/wiki/Individual-projects-and-tutorials-(in-Russian)). 
+Цель курса – развить понимание основных концепций машинного обучения (теория) и дать навыки его использования (практика). Поэтому статьи не без математики и поэтому в курсе множество активностей: домашние задания, соревнования на Kaggle Inclass, слушатели сами пишут [тьюториалы](https://github.com/Yorko/mlcourse.ai/wiki/Individual-projects-and-tutorials-(in-Russian)) по интересным темам и выполняют [индивидуальные проекты](https://github.com/Yorko/mlcourse.ai/wiki/Individual-projects-and-tutorials-(in-Russian)). 
 
-Требуются начальные навыки программирования на Python и знание математики (математический анализ, линейная алгебра, теория вероятностей, математическая статистика) на уровне 2 курса технического ВУЗа. Подробнее – в [Wiki репозитория](https://github.com/Yorko/mlcourse_open/wiki/Prerequisites:-Python,-math-and-DevOps). 
+Требуются начальные навыки программирования на Python и знание математики (математический анализ, линейная алгебра, теория вероятностей, математическая статистика) на уровне 2 курса технического ВУЗа. Подробнее – в [Wiki репозитория](https://github.com/Yorko/mlcourse.ai/wiki/Prerequisites:-Python,-math-and-DevOps). 
 
-### Статьи на Хабрахабре
+### Статьи на Хабре
 1. [Первичный анализ данных с Pandas](https://habrahabr.ru/company/ods/blog/322626/)
 2. [Визуальный анализ данных с Python](https://habrahabr.ru/company/ods/blog/323210/)
 3. [Классификация, деревья решений и метод ближайших соседей](https://habrahabr.ru/company/ods/blog/322534/)
