@@ -18,7 +18,7 @@ Rules:
 - the maximum number of submissions per day is 5, this is an individual competition, i.e. max team size = 1, team merges are not allowed
 - if you’d like to get credits in our course rating, then rename your team on Kaggle in full accordance with your name in the rating (the rating will appear pretty soon after the 1st assignment’s deadline)
 - up to April 15 (inclusive), different benchmarks may appear, and credits are awarded only to those who beat *all* benchmarks on  private LeaderBoard (ROC AUC is strictly greater than that of all benchmarks) 
-- if you overfitted and suffered from shake-up (so you’ve beaten all benchmarks on public LB but failed to beat all benchmarks on private LB ) – than no offense, there’ll be no credits
+- if you overfitted and suffered from shake-up (so you’ve beaten all benchmarks on public LB but failed to beat all benchmarks on private LB ) – then no offense, there’ll be no credits
 - deadline is April 23, 2018 
 - after the deadline, till April 25, 2018 (23.59 CEST), those who beat all benchmarks should upload their reproducible solutions (python scripts) [here](https://www.dropbox.com/request/brv4iV9IjlZp3Am6vLRl)
 - the competition finals as well as the final rating of the course will be published on April 27
@@ -53,5 +53,5 @@ It is possible to include training some models, but only so that the results are
 For each competition.
 
 Requirements (once again):
-- team name should be cooncide with the name in our course rating
+- team name should be coincide with the name in our course rating
 - results on LB should not exceed the above thresholds, without spoilers plz, these competitions will still be used in future
