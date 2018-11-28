@@ -1,6 +1,6 @@
 ![](https:github.com/Yorko/mlcourse_open/blob/master/img/ods_stickers.jpg)
 ## Top-10 performers in the 1st English session of the Open Machine Learning Course by OpenDataScience
-(according to the final rating based on assignments and Kaggle competitions. The session took place from Feb 6 till April 27, 2018, there were about 200 participants)
+(according to the [final rating](https://drive.google.com/open?id=1VlVgHJSQff0huK1hPsyNiImztc7wop0E8Gvw3qO5vBk) based on assignments and Kaggle competitions. The session took place from Feb 6 till April 27, 2018, there were about 200 participants)
 1. Yevgeni Berkovitch, [LinkedIn](https://www.linkedin.com/in/yberkovitch/), [e-mail](mailto:taoberkovitch@gmail.com)
 1. Alex Lee, [GitHub](https://www.github.com/alwc), [LinkedIn](https://www.linkedin.com/in/alexwclee/), [e-mail](mailto:alwc90@gmail.com)
 1. Sümeyra Bedir, [GitHub](https://www.github.com/smyrbdr), [LinkedIn](https://www.linkedin.com/in/sumeyrabedir), [e-mail](mailto:smyrbdr@gmail.com)
