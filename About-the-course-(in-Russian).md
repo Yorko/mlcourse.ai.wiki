@@ -25,11 +25,11 @@
 3. [Классификация. Деревья решений]https://www.youtube.com/watch?v=crerhGu3j-8)
 4. [Логистическая регрессия](https://www.youtube.com/watch?v=NO4KSNbsXZE) + обсуждение [соревнования](https://inclass.kaggle.com/c/catch-me-if-you-can-intruder-detection-through-webpage-session-tracking2) Kaggle
 5. [Случайный лес](https://www.youtube.com/watch?v=_XKQY62NJus)
-6. [Регрессия, регуляризация](https://www.youtube.com/watch?v=c_EsDMF3rsI)
-7. [Обучение без учителя](https://www.youtube.com/watch?v=qmW968tw3AM)
-8. [Признаки, SGD, Vowpal Wabbit](https://www.youtube.com/watch?v=MnLc7xKSAsk)
-9. [Временные ряды](https://youtu.be/nQjul-5_0_M)
-10. [Градиентный бустинг](https://youtu.be/x5Bz9ChD7N0)
+6. [Регрессия, регуляризация](https://www.youtube.com/watch?v=70WsnE4ep1Y)
+7. [Обучение без учителя](https://www.youtube.com/watch?v=u6_b0I4fGgc)
+8. [Признаки, SGD, Vowpal Wabbit](https://www.youtube.com/watch?v=_bRb7LYeOp4)
+9. [Временные ряды](https://youtu.be/vZueTTJGec4)
+10. [Градиентный бустинг](https://youtu.be/ow5LdsjzfL0)
 
 #### Беседы о Data Science
 11. [Александр Дьяконов](https://www.youtube.com/watch?v=qV3yjIyj7Dc)
