@@ -3,7 +3,7 @@ Definitely, one of the best courses on Deep Learning. We are going to study toge
 **Main links**
 - The [course](http://cs231n.stanford.edu/) itself 
 - Video-lectures, youtube [channel](https://goo.gl/pcj7c8). Prerequisites are given in the 1st lecture  
-- Smth is going to appear [here](https://github.com/Yorko/mlcourse_open/tree/master/class_cs231n) as well 
+- [Syllabus](http://cs231n.stanford.edu/syllabus.html) with assignments
 
 **Assignments**
 
