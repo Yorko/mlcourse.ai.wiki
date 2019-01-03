@@ -26,12 +26,12 @@ Authors claim that you can pass the course even with typical hardware. However, 
 
 - 09.01.19 – 15.01.19. [Lecture 1](https://www.youtube.com/watch?v=vT1JzLTH4G4&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv) and [Lecture 2](https://www.youtube.com/watch?v=OoUX-nOEjG0&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=2), [Assignment 1](http://cs231n.github.io/assignments2018/assignment1/) announced
 - 16.01.19 – 22.01.19. [Lecture 3](https://www.youtube.com/watch?v=h7iBpEHGVNc&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=3) and [Lecture 4](https://www.youtube.com/watch?v=h7iBpEHGVNc&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=4)
-- 23.01.19 – 29.01.19. Lecture 5 and Lecture 6
+- 23.01.19 – 29.01.19. [Lecture 5](https://www.youtube.com/watch?v=h7iBpEHGVNc&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=5) and [Lecture 6](https://www.youtube.com/watch?v=h7iBpEHGVNc&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=6)
 - 30.01.19 – **A1 due**. You can upload your solution [here](https://www.dropbox.com/request/t7BEfsBO6FsVrVgs7dGf)
-- 30.01.19 – 05.02.19. Lecture 7 and Lecture 8, [Assignment 2](http://cs231n.github.io/assignments2018/assignment2/) announced
-- 06.02.19 – 12.02.19. Lecture 9 and Lecture 10
-- 13.02.19 – 19.02.19. Lecture 11 and Lecture 12
+- 30.01.19 – 05.02.19. [Lecture 7](https://www.youtube.com/watch?v=h7iBpEHGVNc&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=7) and [Lecture 8](https://www.youtube.com/watch?v=h7iBpEHGVNc&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=8), [Assignment 2](http://cs231n.github.io/assignments2018/assignment2/) announced
+- 06.02.19 – 12.02.19. [Lecture 9](https://www.youtube.com/watch?v=h7iBpEHGVNc&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=9) and [Lecture 10](https://www.youtube.com/watch?v=h7iBpEHGVNc&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=10)
+- 13.02.19 – 19.02.19. [Lecture 11](https://www.youtube.com/watch?v=vT1JzLTH4G4&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=11) and [Lecture 12](https://www.youtube.com/watch?v=OoUX-nOEjG0&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=12)
 - 20.02.19 – **A2 due**. You can upload your solution [here](https://www.dropbox.com/request/SYokh4VUuIpZRFe1bPHM)
-- 20.02.19 – 26.02.19. Lecture 13 and Lecture 14, [Assignment 3](http://cs231n.github.io/assignments2018/assignment3/) announced
-- 27.02.19 – 05.03.19. Lecture 15 and Lecture 16
+- 20.02.19 – 26.02.19. [Lecture 13](https://www.youtube.com/watch?v=h7iBpEHGVNc&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=13) and [Lecture 14](https://www.youtube.com/watch?v=h7iBpEHGVNc&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=14), [Assignment 3](http://cs231n.github.io/assignments2018/assignment3/) announced
+- 27.02.19 – 05.03.19. [Lecture 15](https://www.youtube.com/watch?v=h7iBpEHGVNc&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=15) and [Lecture 16](https://www.youtube.com/watch?v=h7iBpEHGVNc&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv&index=16)
 - 13.03.19 – **A3 due**. You can upload your solution [here](https://www.dropbox.com/request/omK1M8XNUH7KvGps3siF)
