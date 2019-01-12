@@ -5,7 +5,7 @@
 
 Цель курса – развить понимание основных концепций машинного обучения (теория) и дать навыки его использования (практика). Поэтому статьи не без математики и поэтому в курсе множество активностей: домашние задания, соревнования на Kaggle Inclass, слушатели сами пишут [тьюториалы](https://github.com/Yorko/mlcourse.ai/wiki/Individual-projects-and-tutorials-(in-Russian)) по интересным темам и выполняют [индивидуальные проекты](https://github.com/Yorko/mlcourse.ai/wiki/Individual-projects-and-tutorials-(in-Russian)). 
 
-Требуются начальные навыки программирования на Python и знание математики (математический анализ, линейная алгебра, теория вероятностей, математическая статистика) на уровне 2 курса технического ВУЗа. Подробнее – в [Wiki репозитория](https://github.com/Yorko/mlcourse.ai/wiki/Prerequisites:-Python,-math-and-DevOps). 
+Требуются начальные навыки программирования на Python и знание математики (математический анализ, линейная алгебра, теория вероятностей, математическая статистика) на уровне 2 курса технического ВУЗа. Подробнее – в [Wiki репозитория](https://github.com/Yorko/mlcourse.ai/wiki/Prerequisites:-Python,-math-and-DevOps-(in-Russian)). 
 
 ### Статьи на Хабре
 1. [Первичный анализ данных с Pandas](https://habrahabr.ru/company/ods/blog/322626/)
@@ -22,7 +22,7 @@
 ### Видеолекции
 1. [Первичный анализ данных с Pandas](https://www.youtube.com/watch?v=OAy96yiWohk)
 2. [Визуальный анализ данных с Seaborn и Matplotlib](https://www.youtube.com/watch?v=uwQat1TV0JM)
-3. [Классификация. Деревья решений]https://www.youtube.com/watch?v=crerhGu3j-8)
+3. [Классификация. Деревья решений](https://www.youtube.com/watch?v=crerhGu3j-8)
 4. [Логистическая регрессия](https://www.youtube.com/watch?v=NO4KSNbsXZE) + обсуждение [соревнования](https://inclass.kaggle.com/c/catch-me-if-you-can-intruder-detection-through-webpage-session-tracking2) Kaggle
 5. [Случайный лес](https://www.youtube.com/watch?v=_XKQY62NJus)
 6. [Регрессия, регуляризация](https://www.youtube.com/watch?v=70WsnE4ep1Y)
@@ -64,7 +64,7 @@
  - [План совместного прохождения курса cs231n c 23.04.2018](https://github.com/Yorko/mlcourse_open/wiki/Passing-cs231n-together-(in-Russian))
  - [Авторы статей и лекторы](https://github.com/Yorko/mlcourse_open/wiki/Authors-(in-Russian)). Вкратце представляем всех, кто поработал над курсом.
  - [ПО для прохождения курса и Docker](https://github.com/Yorko/mlcourse_open/wiki/Software-requirements-and-Docker-container-(in-Russian)) – как настроить все ПО для прохождения курса. В частности, описывается, как запустить у себя Docker-контейнер, в котором уже все установлено.
- - [Топ-100 1-ой сессии курса](https://github.com/Yorko/mlcourse_open/wiki/Session-1-final-rating-(in-Russian)). 1-я сессия курса прошла с 28 февраля по 10 июня 2017 года – с домашними заданими, соревнованиями, тьюториалами, конкурсами по визуализации и общим рейтингом. Более 500 участников.
+ - [Топ-100 1-ой сессии курса](https://github.com/Yorko/mlcourse_open/wiki/Session-1-final-rating-(in-Russian)). 1-я сессия курса прошла с 28 февраля по 10 июня 2017 года – с домашними заданиями, соревнованиями, тьюториалами, конкурсами по визуализации и общим рейтингом. Более 500 участников.
  - [Топ-100 2-ой сессии курса](https://github.com/Yorko/mlcourse_open/wiki/Session-2-final-rating-(in-Russian)).  2-я сессия курса прошла с 6 сентября по 17 ноября 2017 года – добавились индивидуальные проекты. Более 1300 участников.
  - [Топ-100 3-ей сессии курса](https://github.com/Yorko/mlcourse.ai/wiki/Session-3-final-rating-(in-Russian)).  3-я сессия курса прошла с февраля по апрель 2018 года. Более 1800 участников.
  - [Тьюториалы и проекты](https://github.com/Yorko/mlcourse_open/wiki/Individual-projects-and-tutorials-(in-Russian)). Одним из заданий в курсе было написать тьюториал на одну из тем вокруг машинного обучения и анализа данных и выполнить индивидуальный проект по предложенному плану.
