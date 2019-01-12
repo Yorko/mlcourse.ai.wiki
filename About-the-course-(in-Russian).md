@@ -1,6 +1,6 @@
 ![ODS stickers](https://github.com/Yorko/mlcourse_open/blob/master/img/ods_stickers.jpg)
 
-Основной сайт курса - [mlcourse.ai](mlcourse.ai). [Анонс](https://habrahabr.ru/company/ods/blog/344044/) курса на Хабре. [Youtube-канал](https://www.youtube.com/playlist?list=PLVlY_7IJCMJdgcCtQfzj5j8OVB_Y0GJCl) c онлайн-трансляциями и записями лекций.
+Основной сайт курса - [mlcourse.ai](https://mlcourse.ai/). [Анонс](https://habrahabr.ru/company/ods/blog/344044/) курса на Хабре. [Youtube-канал](https://www.youtube.com/playlist?list=PLVlY_7IJCMJdgcCtQfzj5j8OVB_Y0GJCl) c онлайн-трансляциями и записями лекций.
 Курс проводится на английском языке, обсуждается в Slack [OpenDataScience](http://ods.ai/) в канале **#mlcourse_ai**. Но также для желающих есть канал **#mlcourse_ai_rus** и объявления – в [группе](https://vk.com/mlcourse) ВКонтакте.
 
 Цель курса – развить понимание основных концепций машинного обучения (теория) и дать навыки его использования (практика). Поэтому статьи не без математики и поэтому в курсе множество активностей: домашние задания, соревнования на Kaggle Inclass, слушатели сами пишут [тьюториалы](https://github.com/Yorko/mlcourse.ai/wiki/Individual-projects-and-tutorials-(in-Russian)) по интересным темам и выполняют [индивидуальные проекты](https://github.com/Yorko/mlcourse.ai/wiki/Individual-projects-and-tutorials-(in-Russian)). 
