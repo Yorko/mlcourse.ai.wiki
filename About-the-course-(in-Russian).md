@@ -69,4 +69,4 @@
  - [Топ-100 3-ей сессии курса](https://github.com/Yorko/mlcourse.ai/wiki/Session-3-final-rating-(in-Russian)).  3-я сессия курса прошла с февраля по апрель 2018 года. Более 1800 участников.
  - [Тьюториалы и проекты](https://github.com/Yorko/mlcourse_open/wiki/Individual-projects-and-tutorials-(in-Russian)). Одним из заданий в курсе было написать тьюториал на одну из тем вокруг машинного обучения и анализа данных и выполнить индивидуальный проект по предложенному плану.
 
-*Поддержать курс можно на краудфандинговой платформе [Patreon](https://www.patreon.com/ods_mlcourse)*
+*Поддержать курс можно на краудфандинговой платформе [Patreon](https://www.patreon.com/ods_mlcourse) (ежемесячный платеж) и [Ko-fi](https://ko-fi.com/mlcourse_ai) (разовый платеж)*
