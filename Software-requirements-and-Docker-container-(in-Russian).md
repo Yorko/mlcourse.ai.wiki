@@ -1,3 +1,5 @@
+_Актуальная версия на англ. – [тут](https://mlcourse.ai/book/prereqs/software_devops.html) на сайте [mlcourse.ai](https://mlcourse.ai)_
+
 # Pip и Anaconda
 В курсе используются тетрадки `Jupyter`, библиотеки `Pandas`, `Sklearn`, `Xgboost`, `Vowpal Wabbit` и некоторые другие. Большинство пакетов можно поставить через питоновский установщик `pip`, но проще установить [`Anaconda`](https://www.anaconda.com/download/)  с python3 – там будет уже куча нужных библиотек. Дополнительно для курса понадобятся разве что  `Xgboost`, `Vowpal Wabbit`. Плюс по желанию (скорее всего для соревнований) `LightGBM` и `CatBoost`.
 
